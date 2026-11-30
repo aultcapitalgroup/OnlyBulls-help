@@ -62,7 +62,6 @@
       {
         "group": "Card Packs",
         "pages": [
-          "card-packs",
           "card-packs-v2"
         ]
       },
